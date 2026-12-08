@@ -4,6 +4,7 @@ This github reposity will document my personal homelab project, focusing on self
 
 ## Why do this?
   - I have seen many other people on social media create their own homelab project, inspiring me to do so. I've grown up around technology, and decided that a homelab project would allow me to gain skills that will be useful in the future, while being a useful tool for my everyday use.
+  - This project is also an excellent opportunity to gain hands-on experience with infrastructure tools and grow my confidence in handling hardware and using Linux.
 
 ## Project Goals
   - Build a self-contained, reliable, and self-hosted environment
@@ -36,5 +37,12 @@ This github reposity will document my personal homelab project, focusing on self
   - Syncthing - syncs files across the system
 
 ## Documentation
+  - [Hardware](docs/hardware.md)
+  - [Services Overview](docs/services.md)
+  - [Implementation Phases](docs/phases/)
 
 ## Roadmap
+  - [ ] Phase 1: Core Foundation
+  - [ ] Phase 2: Media automation pipeline
+  - [ ] Phase 3: Photo management and File sync
+  - [ ] Phase 4: Expansions
