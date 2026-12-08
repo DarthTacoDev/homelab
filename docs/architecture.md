@@ -1,4 +1,5 @@
 # Architecture
+This file should provide clarifications on the structure of the entire system and a wider overview of the project
 
 ## Overview
 This homelab mainly focuses on a modular, self-hosted and self-contained environment
