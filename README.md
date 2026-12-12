@@ -12,14 +12,6 @@ This github reposity will document my personal homelab project, focusing on self
   - Create an automated media pipeline and self-hosted photo management system
   - Establish and practice documentation habits
 
-## Current Project Status
-**Phase 1 - Core Foundation** (Current in-progress)
-
-  - [x] Hardware selected and purchased
-  - [x] Base OS and Docker + Portainer Installed
-  - [ ] Tailscale remote access working
-  - [ ] Dashboard (Homarr) and monitoring (Uptime Kuma) deployed
-
 ## Planned Infrastructure
   - Computer: Refurbished business miniature computers (Lenovo Thinkcenter, Dell Optiplex)
   - Network: Tailscale for security and easy remote access
@@ -46,3 +38,11 @@ This github reposity will document my personal homelab project, focusing on self
   - [ ] Phase 2: Media automation pipeline
   - [ ] Phase 3: Photo management and File sync
   - [ ] Phase 4: Expansions
+
+## Current Project Status
+**Phase 1 - Core Foundation** (Current in-progress)
+
+  - [x] Hardware selected and purchased
+  - [x] Base OS and Docker + Portainer Installed
+  - [x] Tailscale remote access working
+  - [x] Dashboard (Homarr) and monitoring (Uptime Kuma) deployed
