@@ -15,8 +15,8 @@ This github reposity will document my personal homelab project, focusing on self
 ## Current Project Status
 **Phase 1 - Core Foundation** (Current in-progress)
 
-  - [ ] Hardware selected and purchased
-  - [ ] Base OS and Docker + Portainer Installed
+  - [x] Hardware selected and purchased
+  - [x] Base OS and Docker + Portainer Installed
   - [ ] Tailscale remote access working
   - [ ] Dashboard (Homarr) and monitoring (Uptime Kuma) deployed
 
